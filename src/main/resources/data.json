@@ -1,0 +1,38 @@
+[
+  {
+    "odNumber": "OD-2024-001",
+    "classifiedValue": "Confidential",
+    "updatedBy": "John Doe",
+    "keytermName": "KT-Finance-2024",
+    "status": "Active",
+    "createdDate": "2024-01-15",
+    "lastModified": "2024-11-20"
+  },
+  {
+    "odNumber": "OD-2024-002",
+    "classifiedValue": "Internal",
+    "updatedBy": "Jane Smith",
+    "keytermName": "KT-Operations-2024",
+    "status": "Pending",
+    "createdDate": "2024-02-20",
+    "lastModified": "2024-10-15"
+  },
+  {
+    "odNumber": "OD-2024-003",
+    "classifiedValue": "Public",
+    "updatedBy": "Bob Johnson",
+    "keytermName": "KT-Marketing-2024",
+    "status": "Completed",
+    "createdDate": "2024-03-10",
+    "lastModified": "2024-09-30"
+  },
+  {
+    "odNumber": "OD-2024-004",
+    "classifiedValue": "Restricted",
+    "updatedBy": "Alice Williams",
+    "keytermName": "KT-Legal-2024",
+    "status": "Active",
+    "createdDate": "2024-04-05",
+    "lastModified": "2024-12-01"
+  }
+]
